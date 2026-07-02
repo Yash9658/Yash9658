@@ -1,162 +1,179 @@
 <div align="center">
 
-# Hi 👋, I'm Yash Rathoure
+# Hi there 👋, I'm Yash Rathoure
 
-### 🚀 Full Stack MERN Developer | AI & System Design Learner
+### 🚀 Full Stack Developer • Backend Enthusiast • Generative AI Learner
 
-<img src="https://readme-typing-svg.herokuapp.com?font=Fira+Code&size=25&duration=4000&center=true&vCenter=true&width=700&lines=Full+Stack+MERN+Developer;AI+Enthusiast;System+Design+Learner;Open+Source+Contributor;Always+Learning+🚀" />
+<img src="https://readme-typing-svg.herokuapp.com?font=JetBrains+Mono&weight=600&size=20&duration=3500&pause=1200&color=58A6FF&center=true&vCenter=true&width=700&lines=Building+Scalable+Web+Applications;Turning+Ideas+Into+Products;Backend+Engineering+Enthusiast;Exploring+Generative+AI;Always+Learning+Something+New..." />
+
+<p align="center">
+  <a href="https://linkedin.com/in/yash-rathore-30a099216">
+    <img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  </a>
+
+  <a href="mailto:yashrathore965@gmail.com">
+    <img src="https://img.shields.io/badge/Gmail-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  </a>
+
+  <a href="https://x.com/yashy90529143">
+    <img src="https://img.shields.io/badge/X-000000?style=for-the-badge&logo=x"/>
+  </a>
+
+  <a href="https://instagram.com/yashrathore9826">
+    <img src="https://img.shields.io/badge/Instagram-E4405F?style=for-the-badge&logo=instagram&logoColor=white"/>
+  </a>
+</p>
+
+<img src="https://komarev.com/ghpvc/?username=yash9658&style=for-the-badge&color=blueviolet"/>
 
 </div>
 
 ---
 
+<table>
+<tr>
+
+<td width="55%" valign="top">
+
 ## 👨‍💻 About Me
 
-- 🎓 Passionate Full Stack Developer
-- 🌱 Currently learning **Artificial Intelligence & System Design**
-- 💻 Building scalable web applications using the **MERN Stack**
-- 🧠 Interested in Backend Engineering & Distributed Systems
-- 🚀 Love solving DSA problems and building real-world projects
-- ⚡ Always exploring new technologies
+I'm a **Full Stack Developer** passionate about building scalable, user-focused web applications.
+
+Currently, I'm expanding my expertise in **Generative AI**, **Backend Engineering**, and **System Design**, with the goal of building software that performs well in real-world environments.
+
+### 🚀 Current Focus
+
+- ⚡ Building Full Stack MERN Applications
+- 🤖 Exploring Generative AI & LLMs
+- 🏗 Learning System Design
+- 📚 Solving DSA & Backend Problems
+- 🌱 Contributing to Open Source
+
+> **"Build software that solves problems—not just projects that fill a portfolio."**
+
+</td>
+
+<td width="45%" valign="top">
+
+## 🛠 Tech Stack
+
+### Languages
+
+<img src="https://skillicons.dev/icons?i=cpp,js,ts,python"/>
+
+### Frontend
+
+<img src="https://skillicons.dev/icons?i=react,nextjs,tailwind,html,css"/>
+
+### Backend
+
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,mysql"/>
+
+### Tools
+
+<img src="https://skillicons.dev/icons?i=docker,git,github,postman,vscode"/>
+
+</td>
+
+</tr>
+</table>
 
 ---
 
-# 🌐 Connect With Me
+## 📊 GitHub Analytics
 
-<p align="left">
+<p align="center">
 
-<a href="https://linkedin.com/in/YOUR-LINKEDIN">
-<img src="https://img.shields.io/badge/LinkedIn-blue?style=for-the-badge&logo=linkedin"/>
+<img width="49%" src="https://github-readme-stats.vercel.app/api?username=yash9658&show_icons=true&theme=tokyonight&hide_border=true"/>
+
+<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=yash9658&layout=compact&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+<p align="center">
+
+<img width="70%" src="https://streak-stats.demolab.com?user=yash9658&theme=tokyonight&hide_border=true"/>
+
+</p>
+
+---
+
+## 📈 Contribution Graph
+
+<p align="center">
+
+<img src="https://github-readme-activity-graph.vercel.app/graph?username=yash9658&theme=tokyo-night&hide_border=true"/>
+
+</p>
+
+---
+
+<table>
+<tr>
+
+<td width="50%" valign="top">
+
+## 🌱 Currently Learning
+
+- 🤖 Generative AI
+- 🔍 Retrieval-Augmented Generation (RAG)
+- 🏗 System Design
+- 🐳 Docker
+- ☁️ AWS Fundamentals
+
+</td>
+
+<td width="50%" valign="top">
+
+## 🎯 2026 Goals
+
+- 🚀 Build Production-Ready AI Applications
+- 💼 Secure an SDE Internship
+- 🌍 Contribute to Open Source
+- 📖 Master Backend Engineering
+- ☁️ Learn Cloud Architecture
+
+</td>
+
+</tr>
+</table>
+
+---
+
+## 💡 Developer Philosophy
+
+```text
+Learn → Build → Break → Improve → Repeat
+```
+
+I believe great software comes from continuous learning, thoughtful design, and solving real problems that create value for users.
+
+---
+
+<div align="center">
+
+### 📫 Let's Connect
+
+<p>
+
+<a href="mailto:yashrathore965@gmail.com">
+<img src="https://skillicons.dev/icons?i=gmail"/>
 </a>
 
-<a href="mailto:YOUR_EMAIL@gmail.com">
-<img src="https://img.shields.io/badge/Gmail-red?style=for-the-badge&logo=gmail"/>
+<a href="https://linkedin.com/in/yash-rathore-30a099216">
+<img src="https://skillicons.dev/icons?i=linkedin"/>
+</a>
+
+<a href="https://github.com/yash9658">
+<img src="https://skillicons.dev/icons?i=github"/>
 </a>
 
 </p>
 
 ---
 
-# 💻 Tech Stack
+⭐ **Thanks for visiting my profile!**
 
-## Languages
-
-![JavaScript](https://img.shields.io/badge/Javascript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![C++](https://img.shields.io/badge/C++-00599C?style=for-the-badge&logo=cplusplus)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python)
-
----
-
-## Frontend
-
-![React](https://img.shields.io/badge/React-20232A?style=for-the-badge&logo=react)
-
-![Redux](https://img.shields.io/badge/Redux-593D88?style=for-the-badge&logo=redux)
-
-![HTML5](https://img.shields.io/badge/HTML-E34F26?style=for-the-badge&logo=html5)
-
-![CSS3](https://img.shields.io/badge/CSS-1572B6?style=for-the-badge&logo=css3)
-
-![TailwindCSS](https://img.shields.io/badge/Tailwind-38B2AC?style=for-the-badge&logo=tailwind-css)
-
-![Bootstrap](https://img.shields.io/badge/Bootstrap-563D7C?style=for-the-badge&logo=bootstrap)
-
----
-
-## Backend
-
-![NodeJS](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=node.js)
-
-![Express](https://img.shields.io/badge/Express-black?style=for-the-badge&logo=express)
-
-![MongoDB](https://img.shields.io/badge/MongoDB-4EA94B?style=for-the-badge&logo=mongodb)
-
-![MySQL](https://img.shields.io/badge/MySQL-blue?style=for-the-badge&logo=mysql)
-
----
-
-## Tools
-
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git)
-
-![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github)
-
-![VS Code](https://img.shields.io/badge/VSCode-007ACC?style=for-the-badge&logo=visual-studio-code)
-
-![Postman](https://img.shields.io/badge/Postman-FF6C37?style=for-the-badge&logo=postman)
-
-![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker)
-
----
-
-# 🚀 Currently Learning
-
-- 🤖 Artificial Intelligence
-- 🧠 Machine Learning Fundamentals
-- ⚙️ System Design
-- ☁️ Cloud Computing
-- 🐳 Docker & Kubernetes
-
----
-
-# 📊 GitHub Analytics
-
-![](https://github-readme-stats.vercel.app/api?username=yash9658&show_icons=true&theme=tokyonight)
-
-![](https://github-readme-streak-stats.herokuapp.com/?user=yash9658&theme=tokyonight)
-
-![](https://github-readme-stats.vercel.app/api/top-langs/?username=yash9658&layout=compact&theme=tokyonight)
-
----
-
-# 🏆 GitHub Trophies
-
-![](https://github-profile-trophy.vercel.app/?username=yash9658&theme=tokyonight&row=1&column=7)
-
----
-
-# 📈 Contribution Graph
-
-![](https://github-readme-activity-graph.vercel.app/graph?username=yash9658&theme=tokyo-night)
-
----
-
-# 🐍 Contribution Snake
-
-![Snake animation](https://github.com/yash9658/yash9658/blob/output/github-contribution-grid-snake.svg)
-
----
-
-# ✨ Featured Strengths
-
-✅ Full Stack MERN Development
-
-✅ REST API Development
-
-✅ Authentication & Authorization
-
-✅ Responsive UI
-
-✅ Backend Development
-
-✅ Database Design
-
-✅ AI Learning
-
-✅ System Design Learning
-
----
-
-# 💡 Quote
-
-> **"Code. Learn. Build. Repeat."**
-
----
-
-<div align="center">
-
-### ⭐ Thanks for visiting my profile!
-
-If you like my work, don't forget to ⭐ my repositories.
+*"Code with curiosity. Build with purpose."*
 
 </div>
